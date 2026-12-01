@@ -1,11 +1,11 @@
 :root {
-    --primary: #2D4F43;
-    --background: #FAF7F2;
-    --accent: #8C3B4A;
-    --text: #222222;
+    --primary: #5C2C3D;
+    --background: #FDF8F6;
+    --accent: #8F3D52;
+    --text: #262123;
     --surface: #FFFFFF;
-    --border: #D8D2C8;
-    --highlight-bg: #E8EFEA;
+    --border: #E4D5D3;
+    --highlight-bg: #F5E9E6;
     --font-heading: 'Playfair Display', Georgia, serif;
     --font-body: 'Lato', Arial, sans-serif;
 }
