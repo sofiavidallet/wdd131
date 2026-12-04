@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultation | Sofia Vidallet Skin Studio</title>
+    <meta name="description" content="Request a personalized facial cosmetology consultation at Sofia Vidallet Skin Studio in Corrientes, Argentina.">
+    <meta name="author" content="Sofía Helena Vidallet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <svg class="brand-logo" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true">
+                    <circle cx="32" cy="32" r="30" fill="#FDF8F6" stroke="#8F3D52" stroke-width="2.5"/>
+                    <path d="M22 25 C22 15, 42 15, 42 25 C42 36, 37 46, 32 48 C27 46, 22 36, 22 25 Z" fill="none" stroke="#5C2C3D" stroke-width="2.2"/>
+                    <path d="M26 29 Q28.5 27 31 29" fill="none" stroke="#5C2C3D" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M33 29 Q35.5 27 38 29" fill="none" stroke="#5C2C3D" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M29 38 Q32 40.5 35 38" fill="none" stroke="#8F3D52" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M44 17 C49 17, 51 22, 46 26 C44 23, 44 19, 44 17 Z" fill="#8F3D52"/>
+                </svg>
+                <span class="brand-name">Sofia Vidallet Skin Studio</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="treatments.html">Treatments</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Consultation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <h1>Book a Facial Consultation</h1>
+                <p>Share your skin profile and preferred treatment so we can prepare a tailored protocol before your visit.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <div>
+                    <form id="consultation-form" class="consultation-form">
+                        <h2>Consultation Request Form</h2>
+
+                        <div class="form-group">
+                            <label for="clientName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="clientName" name="clientName" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientEmail">Email Address <span class="required">*</span></label>
+                            <input type="email" id="clientEmail" name="clientEmail" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferredTreatment">Preferred Facial Treatment <span class="required">*</span></label>
+                            <select id="preferredTreatment" name="preferredTreatment" required>
+                                <option value="" disabled selected>Select a treatment...</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="form-group">
+                            <legend>Primary Skin Type <span class="required">*</span></legend>
+                            <div class="options-grid">
+                                <div class="option-item">
+                                    <input type="radio" id="skinDry" name="skinType" value="Dry" required>
+                                    <label for="skinDry">Dry</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="radio" id="skinOily" name="skinType" value="Oily" required>
+                                    <label for="skinOily">Oily</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="radio" id="skinSensitive" name="skinType" value="Sensitive" required>
+                                    <label for="skinSensitive">Sensitive</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="radio" id="skinCombination" name="skinType" value="Combination" required>
+                                    <label for="skinCombination">Combination</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form-group">
+                            <legend>Main Skincare Goals <span class="optional">(Select all that apply)</span></legend>
+                            <div class="options-grid">
+                                <div class="option-item">
+                                    <input type="checkbox" id="goalHydration" name="goals" value="Deep Hydration">
+                                    <label for="goalHydration">Deep Hydration</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="checkbox" id="goalPores" name="goals" value="Pore Cleansing">
+                                    <label for="goalPores">Pore Cleansing</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="checkbox" id="goalGlow" name="goals" value="Tone &amp; Radiance">
+                                    <label for="goalGlow">Tone &amp; Radiance</label>
+                                </div>
+                                <div class="option-item">
+                                    <input type="checkbox" id="goalCalming" name="goals" value="Redness &amp; Barrier Care">
+                                    <label for="goalCalming">Redness &amp; Barrier Care</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Appointment Date <span class="required">*</span></label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skinNotes">Current Routine or Allergies <span class="optional">(Optional)</span></label>
+                            <textarea id="skinNotes" name="skinNotes" rows="4" placeholder="Mention any active ingredients, sensitivities, or questions..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-full">Request Consultation</button>
+                    </form>
+
+                    <div id="form-confirmation" class="confirmation-panel hidden" aria-live="polite"></div>
+                </div>
+
+                <aside class="info-panel">
+                    <h2>Studio Information</h2>
+                    <ul class="info-list">
+                        <li><strong>Location:</strong> Corrientes Capital, Corrientes, Argentina</li>
+                        <li><strong>Hours:</strong> Tuesday to Saturday, 9:00 AM – 7:00 PM</li>
+                        <li><strong>Appointments:</strong> Individual sessions by prior reservation</li>
+                        <li><strong>First Visit:</strong> Includes a 15-minute skin barrier evaluation</li>
+                    </ul>
+
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-item">
+                        <h3>How should I prepare for my session?</h3>
+                        <p>Arrive with clean skin if possible, and avoid strong exfoliating acids or retinoids 48 hours prior to your appointment.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can sensitive skin receive chemical peels?</h3>
+                        <p>Yes, when adapted properly. Low-concentration mandelic and lactobionic protocols are evaluated during your initial assessment.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How often should I schedule a facial?</h3>
+                        <p>Most clients benefit from a studio session every 4 to 6 weeks, paired with a simple home routine and daily SPF.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy;<span id="currentyear"></span> Sofia Vidallet Skin Studio | Sofía Helena Vidallet | Corrientes, Argentina</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References &amp; Image Credits</a></p>
+    </footer>
+</body>
+</html>

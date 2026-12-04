@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treatments | Sofia Vidallet Skin Studio</title>
+    <meta name="description" content="Explore facial cosmetology protocols at Sofia Vidallet Skin Studio, filter by skin type, and save treatments to your personal routine.">
+    <meta name="author" content="Sofía Helena Vidallet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <svg class="brand-logo" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true">
+                    <circle cx="32" cy="32" r="30" fill="#FDF8F6" stroke="#8F3D52" stroke-width="2.5"/>
+                    <path d="M22 25 C22 15, 42 15, 42 25 C42 36, 37 46, 32 48 C27 46, 22 36, 22 25 Z" fill="none" stroke="#5C2C3D" stroke-width="2.2"/>
+                    <path d="M26 29 Q28.5 27 31 29" fill="none" stroke="#5C2C3D" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M33 29 Q35.5 27 38 29" fill="none" stroke="#5C2C3D" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M29 38 Q32 40.5 35 38" fill="none" stroke="#8F3D52" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M44 17 C49 17, 51 22, 46 26 C44 23, 44 19, 44 17 Z" fill="#8F3D52"/>
+                </svg>
+                <span class="brand-name">Sofia Vidallet Skin Studio</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="treatments.html" class="active" aria-current="page">Treatments</a></li>
+                    <li><a href="contact.html">Consultation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <h1>Facial Treatments &amp; Protocols</h1>
+                <p>Filter our studio services by skin type and save your preferred treatments to build a personalized routine wishlist.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-controls" role="group" aria-label="Filter treatments by skin type">
+                    <button type="button" class="btn btn-outline filter-btn active" data-filter="all">All Treatments</button>
+                    <button type="button" class="btn btn-outline filter-btn" data-filter="dry">Dry</button>
+                    <button type="button" class="btn btn-outline filter-btn" data-filter="oily">Oily</button>
+                    <button type="button" class="btn btn-outline filter-btn" data-filter="sensitive">Sensitive</button>
+                    <button type="button" class="btn btn-outline filter-btn" data-filter="combination">Combination</button>
+                    <button type="button" class="btn btn-outline filter-btn" data-filter="saved">My Saved Routine</button>
+                </div>
+
+                <div class="saved-bar">
+                    <p id="saved-count" aria-live="polite">0 treatments saved to your personal routine</p>
+                    <button type="button" id="clear-saved" class="btn btn-outline save-btn">Clear Saved</button>
+                </div>
+
+                <div id="treatments-grid" class="cards-grid"></div>
+
+                <div class="center-action">
+                    <a href="contact.html" class="btn btn-primary">Schedule a Treatment Consultation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy;<span id="currentyear"></span> Sofia Vidallet Skin Studio | Sofía Helena Vidallet | Corrientes, Argentina</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References &amp; Image Credits</a></p>
+    </footer>
+</body>
+</html>
